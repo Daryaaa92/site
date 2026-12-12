@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — NEWS BOARD</title>
+    <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <div class="top-links">
+                    <a href="login.html">Вход</a>
+                    <a href="register.html" style="font-weight: 700; color: #000;">Регистрация</a>
+                    <a href="#">Язык</a>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <div class="nav-left">
+                    <a href="index.html">HOME</a>
+                    <a href="news.html">НОВОСТИ</a>
+                    <a href="contacts.html">КОНТАКТЫ</a>
+                </div>
+                <div class="nav-center">
+                    <a href="index.html" class="logo">NEWS BOARD.</a>
+                </div>
+                <div class="nav-right">
+                    <a href="search.html">ПОИСК</a>
+                    <a href="about.html">О НАС</a>
+                    <a href="service.html">СЕРВИС</a>
+                </div>
+            </nav>
+        </header>
+
+        <div class="auth-wrapper">
+            <h1 class="auth-title">Регистрация</h1>
+            <p class="auth-subtitle">Создайте аккаунт, чтобы получать свежие новости</p>
+            
+            <form class="auth-form" onsubmit="event.preventDefault(); alert('Регистрация прошла успешно! (Демо-режим)');">
+                <div class="form-group">
+                    <label for="name">Имя пользователя</label>
+                    <input type="text" id="name" placeholder="Придумайте логин" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Введите ваш email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" placeholder="Придумайте пароль" required>
+                </div>
+                <button type="submit" class="auth-btn">Создать аккаунт</button>
+            </form>
+
+            <div class="auth-footer">
+                Уже есть аккаунт? <a href="login.html">Войти</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
