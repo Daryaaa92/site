@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /login.html
+Disallow: /register.html
+Allow: /
+
+Sitemap: https://daryaaa92.github.io/site/sitemap.xml
