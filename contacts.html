@@ -10,59 +10,10 @@
     <meta property="og:title" content="Контакты редакции — NEWS BOARD">
     <meta property="og:description" content="Телефон, email и адрес редакции новостного портала NEWS BOARD.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ваш-логин.github.io/репозиторий/contacts.html">
-    <meta property="og:image" content="https://ваш-логин.github.io/репозиторий/1.jfif">
+    <meta property="og:url" content="https://daryaaa92.github.io/site/contacts.html">
+    <meta property="og:image" content="https://daryaaa92.github.io/site/1.jfif">
     <meta property="og:site_name" content="NEWS BOARD">
 
-    <!-- Schema.org Organization -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "NEWS BOARD",
-      "url": "https://daryaaa92.github.io/site/",
-      "logo": "https://daryaaa92.github.io/site/1.jfif",
-      "description": "Независимый новостной портал: политика, экономика, культура, общество и технологии.",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+7-495-123-45-67",
-        "contactType": "customer service",
-        "email": "info@newsboard.ru",
-        "availableLanguage": ["Russian", "English"]
-      }
-    }
-    </script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "NEWS BOARD — редакция",
-  "image": "https://daryaaa92.github.io/site/1.jfif",
-  "url": "https://daryaaa92.github.io/site/contacts.html",
-  "telephone": "+7-495-123-45-67",
-  "email": "info@newsboard.ru",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "ул. Примерная, д. 10, офис 5",
-    "addressLocality": "Москва",
-    "postalCode": "101000",
-    "addressCountry": "RU"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 55.755826,
-    "longitude": 37.6173
-  },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    "opens": "09:00",
-    "closes": "18:00"
-  }
-}
-</script>
     <link rel="stylesheet" href="pages.css">
 </head>
 <body>
@@ -101,8 +52,8 @@
         <h1 class="page-title">Контакты</h1>
         <p class="page-intro">Свяжитесь с нами удобным способом — мы отвечаем в течение рабочего дня.</p>
 
-        <!-- Микроформат LocalBusiness через классы h-card / itemprop -->
-        <div class="contact-grid" itemscope itemtype="https://schema.org/LocalBusiness">
+        <!-- Микроразметка: Organization + LocalBusiness (только микроданные) -->
+        <div class="contact-grid" itemscope itemtype="https://schema.org/Organization">
             <div class="contact-item">
                 <strong itemprop="name">Редакция NEWS BOARD</strong>
                 <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
@@ -122,6 +73,23 @@
                 <strong>Режим работы</strong>
                 <p itemprop="openingHours" content="Mo-Fr 09:00-18:00">Пн–Пт: 9:00–18:00</p>
             </div>
+        </div>
+
+        <!-- Дополнительный блок для LocalBusiness (микроформат) -->
+        <div itemscope itemtype="https://schema.org/LocalBusiness" style="display:none;">
+            <meta itemprop="name" content="NEWS BOARD — редакция">
+            <meta itemprop="image" content="https://daryaaa92.github.io/site/1.jfif">
+            <meta itemprop="url" content="https://ваш-логин.github.io/репозиторий/contacts.html">
+            <meta itemprop="telephone" content="+7-495-123-45-67">
+            <meta itemprop="email" content="info@newsboard.ru">
+            <meta itemprop="priceRange" content="$$">
+            <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                <meta itemprop="streetAddress" content="ул. Примерная, д. 10, офис 5">
+                <meta itemprop="addressLocality" content="Москва">
+                <meta itemprop="postalCode" content="101000">
+                <meta itemprop="addressCountry" content="RU">
+            </div>
+            <meta itemprop="openingHours" content="Mo-Fr 09:00-18:00">
         </div>
 
         <section class="flash-news">
