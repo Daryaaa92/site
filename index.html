@@ -3,8 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Главные новости сегодня и последние события в мире. Читайте актуальные новости политики, культуры, мира и технологий на портале NEWS BOARD. Буьте в курсе вех мировых событий первыми!">
     <title>Последние новости сегодня - Главные мировые события NEWS BOARD</title>
+    <meta name="description" content="Главные новости сегодня и последние события в мире. Читайте актуальные новости политики, культуры, мира и технологий на портале NEWS BOARD. Буьте в курсе вех мировых событий первыми!">
+    <!-- Open Graph -->
+<meta property="og:title" content="Последние новости сегодня — NEWS BOARD">
+<meta property="og:description" content="Главные новости сегодня и последние события в мире: политика, экономика, культура, общество и технологии.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ваш-логин.github.io/репозиторий/index.html">
+<meta property="og:image" content="https://ваш-логин.github.io/репозиторий/1.jfif">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="NEWS BOARD">
+
+<!-- Schema.org: NewsMediaOrganization + WebSite (с блоком SearchAction) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsMediaOrganization",
+  "name": "NEWS BOARD",
+  "url": "https://ваш-логин.github.io/репозиторий/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://ваш-логин.github.io/репозиторий/1.jfif"
+  },
+  "sameAs": [
+    "https://t.me/newsboard",
+    "https://vk.com/newsboard"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "NEWS BOARD",
+  "url": "https://ваш-логин.github.io/репозиторий/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://ваш-логин.github.io/репозиторий/search.html?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+    
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="pages.css">
 </head>
@@ -52,37 +93,52 @@
         </section>
 
         <!--NEWS GRID-->
-        <section class="news-grid">
-            <article class="news-card" style="background-image: url('1.jfif');">
-                <div class="card-content">
-                    <div class="news-meta">
-                        <span class="news-date">25 JAN 2020</span>
-                        <span class="news-category">WORLD. TRAVEL.</span>
-                    </div>
-                    <h3>Tucker Carlson to Take 'Long-Planned' Vacation After Writer's Resignation</h3>
-                </div>
-            </article>
 
-            <article class="news-card" style="background-image: url('2.jfif');">
-                <div class="card-content">
-                    <div class="news-meta">
-                        <span class="news-date">25 JAN 2020</span>
-                        <span class="news-category">WORLD. TRAVEL.</span>
-                    </div>
-                    <h3>Gyms Add More Obstacles to Fitness Training</h3>
-                </div>
-            </article>
+<!--NEWS GRID-->
+<section class="news-grid">
+    <!-- Карточка 1 -->
+    <article class="news-card" itemscope itemtype="https://schema.org/NewsArticle" style="background-image: url('1.jfif');">
+        <meta itemprop="image" content="1.jfif">
+        <meta itemprop="author" content="NEWS BOARD">
+        <meta itemprop="publisher" content="NEWS BOARD">
+        <div class="card-content">
+            <div class="news-meta">
+                <span class="news-date" itemprop="datePublished" content="2020-01-25">25 JAN 2020</span>
+                <span class="news-category" itemprop="articleSection">WORLD. TRAVEL.</span>
+            </div>
+            <h3 itemprop="headline">Tucker Carlson to Take 'Long-Planned' Vacation After Writer's Resignation</h3>
+        </div>
+    </article>
 
-            <article class="news-card" style="background-image: url('3.jfif');">
-                <div class="card-content">
-                    <div class="news-meta">
-                        <span class="news-date">25 JAN 2020</span>
-                        <span class="news-category">WORLD. TRAVEL.</span>
-                    </div>
-                    <h3>China Imposes Tit-for-Tat Sanctions on Three American Lawmakers</h3>
-                </div>
-            </article>
-        </section>
+    <!-- Карточка 2 -->
+    <article class="news-card" itemscope itemtype="https://schema.org/NewsArticle" style="background-image: url('2.jfif');">
+        <meta itemprop="image" content="2.jfif">
+        <meta itemprop="author" content="NEWS BOARD">
+        <meta itemprop="publisher" content="NEWS BOARD">
+        <div class="card-content">
+            <div class="news-meta">
+                <span class="news-date" itemprop="datePublished" content="2020-01-25">25 JAN 2020</span>
+                <span class="news-category" itemprop="articleSection">WORLD. TRAVEL.</span>
+            </div>
+            <h3 itemprop="headline">Gyms Add More Obstacles to Fitness Training</h3>
+        </div>
+    </article>
+
+    <!-- Карточка 3 -->
+    <article class="news-card" itemscope itemtype="https://schema.org/NewsArticle" style="background-image: url('3.jfif');">
+        <meta itemprop="image" content="3.jfif">
+        <meta itemprop="author" content="NEWS BOARD">
+        <meta itemprop="publisher" content="NEWS BOARD">
+        <div class="card-content">
+            <div class="news-meta">
+                <span class="news-date" itemprop="datePublished" content="2020-01-25">25 JAN 2020</span>
+                <span class="news-category" itemprop="articleSection">WORLD. TRAVEL.</span>
+            </div>
+            <h3 itemprop="headline">China Imposes Tit-for-Tat Sanctions on Three American Lawmakers</h3>
+        </div>
+    </article>
+</section>
+
 <section class="seo-article">
     <h2>Оперативная лента событий и главные новости дня</h2>
     <p>Информационный портал NEWS BOARD представляет ежедневную подборку материалов о ключевых событиях в стране и за рубежом.Редакция отслеживает динамику мирового информационного поля круглосуточно, отбирая для читательской аудитории наиболее значимые факты, аналитические обзоры и эксклюзивные репортажи. Главная страница портала формируется по принципу максимальной полезности: верхние позиции занимают материалы высокой общественной важности, требующие немедленного внимания щирокой публики. Пользователь получает доступ к структурированной ленте, где каждый тематический блок отделён логически и снабжён точными временными метками.</p>

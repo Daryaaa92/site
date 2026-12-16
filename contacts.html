@@ -3,8 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Официальные контакты редакции новостного портала NEWS BOARD. Чвяжитесь с нами по телефону или электронной почте для сотрудничества, обратной связи или предложения новостей.">
-    <title>Контакты — NEWS BOARD</title>
+    <title>Контакты редакции новостей — Связаться с нами | NEWS BOARD</title>
+    <meta name="description" content="Официальные контакты редакции новостного портала NEWS BOARD. Свяжитесь с нами по телефону или электронной почте для сотрудничества, обратной связи или предложения новостей. Мы отвечаем на все обращения в течение рабочего дня.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Контакты редакции — NEWS BOARD">
+    <meta property="og:description" content="Телефон, email и адрес редакции новостного портала NEWS BOARD.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ваш-логин.github.io/репозиторий/contacts.html">
+    <meta property="og:image" content="https://ваш-логин.github.io/репозиторий/1.jfif">
+    <meta property="og:site_name" content="NEWS BOARD">
+
+    <!-- Schema.org Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "NEWS BOARD",
+      "url": "https://ваш-логин.github.io/репозиторий/",
+      "logo": "https://ваш-логин.github.io/репозиторий/1.jfif",
+      "description": "Независимый новостной портал: политика, экономика, культура, общество и технологии.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+7-495-123-45-67",
+        "contactType": "customer service",
+        "email": "info@newsboard.ru",
+        "availableLanguage": ["Russian", "English"]
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "NEWS BOARD — редакция",
+      "image": "https://ваш-логин.github.io/репозиторий/1.jfif",
+      "url": "https://ваш-логин.github.io/репозиторий/contacts.html",
+      "telephone": "+7-495-123-45-67",
+      "email": "info@newsboard.ru",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Примерная, д. 10, офис 5",
+        "addressLocality": "Москва",
+        "postalCode": "101000",
+        "addressCountry": "RU"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 55.755826,
+        "longitude": 37.6173
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    }
+    </script>
+
     <link rel="stylesheet" href="pages.css">
 </head>
 <body>
@@ -12,7 +71,7 @@
         <header>
             <div class="header-top">
                 <div class="top-links">
-                    <a href="#">Вход / Регистрация</a>
+                    <a href="login.html">Вход / Регистрация</a>
                     <a href="#">Язык</a>
                 </div>
             </div>
@@ -43,22 +102,26 @@
         <h1 class="page-title">Контакты</h1>
         <p class="page-intro">Свяжитесь с нами удобным способом — мы отвечаем в течение рабочего дня.</p>
 
-        <div class="contact-grid">
+        <!-- Микроформат LocalBusiness через классы h-card / itemprop -->
+        <div class="contact-grid" itemscope itemtype="https://schema.org/LocalBusiness">
             <div class="contact-item">
-                <strong>Редакция</strong>
-                <p>г. Москва, ул. Примерная, д. 10, офис 5</p>
+                <strong itemprop="name">Редакция NEWS BOARD</strong>
+                <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                    <span itemprop="addressLocality">г. Москва</span>,
+                    <span itemprop="streetAddress">ул. Примерная, д. 10, офис 5</span>
+                </p>
             </div>
             <div class="contact-item">
                 <strong>Телефон</strong>
-                <p>+7 (495) 123-45-67</p>
+                <p><a href="tel:+74951234567" itemprop="telephone">+7 (495) 123-45-67</a></p>
             </div>
             <div class="contact-item">
                 <strong>Email</strong>
-                <p>info@newsboard.ru</p>
+                <p><a href="mailto:info@newsboard.ru" itemprop="email">info@newsboard.ru</a></p>
             </div>
             <div class="contact-item">
                 <strong>Режим работы</strong>
-                <p>Пн–Пт: 9:00–18:00</p>
+                <p itemprop="openingHours" content="Mo-Fr 09:00-18:00">Пн–Пт: 9:00–18:00</p>
             </div>
         </div>
 
