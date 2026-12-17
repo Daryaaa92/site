@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://daryaaa92.github.io/site/gallery.html</loc>
+
+        <!-- 1 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/komaredaci1080.jpg</image:loc>
+            <image:title>Команда редакции NEWS BOARD</image:title>
+            <image:caption>Утреннее совещание журналистов в офисе</image:caption>
+        </image:image>
+
+        <!-- 2 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/korsmicro1080.webp</image:loc>
+            <image:title>Репортёр с микрофоном на городской улице</image:title>
+            <image:caption>Корреспондент берёт интервью для вечернего репортажа</image:caption>
+        </image:image>
+
+        <!-- 3 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/presskon1080.webp</image:loc>
+            <image:title>Журналисты на пресс-конференции с камерами</image:title>
+            <image:caption>Репортаж из зала официального брифинга пресс-службы</image:caption>
+        </image:image>
+
+        <!-- 4 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/stidia1080.jpg</image:loc>
+            <image:title>Студия новостей с ведущим и экранами</image:title>
+            <image:caption>Прямой эфир NEWS BOARD: подготовка к вечернему выпуску</image:caption>
+        </image:image>
+
+        <!-- 5 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/tipografia1080.jpeg</image:loc>
+            <image:title>Печать свежего тиража газеты в типографии</image:title>
+            <image:caption>Типографский станок выпускает утренний номер издания</image:caption>
+        </image:image>
+
+        <!-- 6 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/stopkagazet1080.webp</image:loc>
+            <image:title>Стопка свежих газет на редакционном столе</image:title>
+            <image:caption>Бумажная версия NEWS BOARD с итогами недели</image:caption>
+        </image:image>
+
+        <!-- 7 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/Parliament1080.jpg</image:loc>
+            <image:title>Зал заседаний и депутаты на обсуждении</image:title>
+            <image:caption>Политический репортаж из здания городской администрации</image:caption>
+        </image:image>
+
+        <!-- 8 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/miting1080.jfif</image:loc>
+            <image:title>Политический митинг на городской площади</image:title>
+            <image:caption>Плакаты и участники общественной акции в центре города</image:caption>
+        </image:image>
+
+        <!-- 9 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/vistavka1080.jpg</image:loc>
+            <image:title>Выставка современного искусства в галерее</image:title>
+            <image:caption>Культурная рубрика: экспозиция картин молодых художников</image:caption>
+        </image:image>
+
+        <!-- 10 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/teatr1080.jpg</image:loc>
+            <image:title>Театральная сцена перед началом спектакля</image:title>
+            <image:caption>Премьера в городском театре при полном аншлаге</image:caption>
+        </image:image>
+
+        <!-- 11 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/razrab1080.jpg</image:loc>
+            <image:title>Программист пишет код для новостного портала</image:title>
+            <image:caption>Веб-разработка интерфейса и оптимизация сайта NEWS BOARD</image:caption>
+        </image:image>
+
+        <!-- 12 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/robot1080.webp</image:loc>
+            <image:title>Учёный в лаборатории тестирует робота</image:title>
+            <image:caption>Научный прорыв: испытания автономной системы в НИИ</image:caption>
+        </image:image>
+
+        <!-- 13 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/ulicasneg1080.jpg</image:loc>
+            <image:title>Заснеженная городская улица зимним утром</image:title>
+            <image:caption>Погода в городе: коммунальные службы работают в снегопад</image:caption>
+        </image:image>
+
+        <!-- 14 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/smartphonvruke1080.webp</image:loc>
+            <image:title>Смартфон с лентой последних новостей</image:title>
+            <image:caption>Мобильное приложение NEWS BOARD всегда под рукой</image:caption>
+        </image:image>
+
+        <!-- 15 -->
+        <image:image>
+            <image:loc>https://daryaaa92.github.io/site/img/nout1080.webp</image:loc>
+            <image:title>Ноутбук с открытым новостным сайтом и кофе</image:title>
+            <image:caption>Утренний обзор событий: чтение свежих обзоров за чашкой</image:caption>
+        </image:image>
+
+    </url>
+</urlset>

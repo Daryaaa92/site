@@ -1,6 +1,9 @@
 User-agent: *
 Disallow: /login.html
 Disallow: /register.html
-Allow: /
+Disallow: /404.html
+Allow: /img/
 
+Host: https://daryaaa92.github.io
 Sitemap: https://daryaaa92.github.io/site/sitemap.xml
+Sitemap: https://daryaaa92.github.io/site/sitemapimages.xml
