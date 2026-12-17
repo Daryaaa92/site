@@ -1,4 +1,4 @@
-/* ===== БАЗА (шапка и контейнер как на сайте) ===== */
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
     font-family: 'Segoe UI', sans-serif;
@@ -18,8 +18,14 @@ body {
     padding-bottom: 15px;
     font-size: 13px;
 }
-.top-links a { color: #333; text-decoration: none; margin-left: 20px; }
-.top-links a:hover { color: #000; }
+.top-links a { 
+    color: #333; 
+    text-decoration: none; 
+    margin-left: 20px; 
+}
+.top-links a:hover { 
+    color: #000; 
+}
 
 .main-nav {
     display: flex;
@@ -34,7 +40,10 @@ body {
     gap: 25px;
     flex: 1;
 }
-.nav-right { justify-content: flex-end; gap: 15px; }
+.nav-right { 
+    justify-content: flex-end; 
+    gap: 15px; 
+}
 .nav-left a, .nav-right a {
     color: #333;
     text-decoration: none;
@@ -50,7 +59,10 @@ body {
     border-bottom: 2px solid #000;
     padding-bottom: 2px;
 }
-.nav-center { flex: 0 0 auto; padding: 0 20px; }
+.nav-center { 
+    flex: 0 0 auto; 
+    padding: 0 20px; 
+}
 .logo {
     font-size: 32px;
     font-weight: 700;
@@ -69,7 +81,10 @@ body {
     border-bottom: 1px solid #e0e0e0;
     margin-bottom: 25px;
 }
-.hero-tabs { display: flex; gap: 30px; }
+.hero-tabs { 
+    display: flex; 
+    gap: 30px; 
+}
 .tab {
     font-size: 13px;
     font-weight: 600;
@@ -78,8 +93,14 @@ body {
     padding-bottom: 5px;
     border-bottom: 2px solid transparent;
 }
-.tab.active { color: #000; border-bottom-color: #000; }
-.hero-weather { font-size: 13px; color: #666; }
+.tab.active { 
+    color: #000; 
+    border-bottom-color: #000; 
+}
+.hero-weather { 
+    font-size: 13px; 
+    color: #666; 
+}
 
 .page-title {
     font-family: 'Georgia', serif;
@@ -98,7 +119,7 @@ body {
     max-width: 800px;
 }
 
-/* ===== ГАЛЕРЕЯ ===== */
+/* ГАЛЕРЕЯ  */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -144,7 +165,7 @@ body {
     margin-bottom: 4px;
 }
 
-/* ===== FLASH NEWS ===== */
+/*  FLASH NEWS  */
 .flash-news {
     display: flex;
     align-items: center;
@@ -167,7 +188,7 @@ body {
     color: #333;
 }
 
-/* ===== АДАПТИВ ===== */
+/*  АДАПТИВ  */
 @media (max-width: 968px) {
     .gallery-grid { grid-template-columns: repeat(2, 1fr); }
     .main-nav { flex-direction: column; gap: 15px; }
